@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use these pages or data, please cite them as below."
+type: dataset
+title: "Virginia By the Books: independent research on Virginia local-government finances"
+authors:
+  - given-names: Jisoo
+    family-names: Yi
+url: "https://pon00050.github.io/va-by-the-books/"
+repository-code: "https://github.com/pon00050/va-by-the-books"
+license: CC-BY-4.0
+date-released: 2026-12-07
+keywords:
+  - Virginia
+  - local government
+  - public finance
+  - audit timeliness
+  - open data
