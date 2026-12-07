@@ -5,34 +5,43 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="last-checked" content="2026-11-21">
 <title>How the late-audits file was made · Virginia By the Books</title>
+<meta name="description" content="How the late-audits data file was made from the state auditor&#x27;s tables: source, method and limits.">
+<link rel="canonical" href="https://pon00050.github.io/va-by-the-books/data/README.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Virginia By the Books">
+<meta property="og:title" content="How the late-audits file was made · Virginia By the Books">
+<meta property="og:description" content="How the late-audits data file was made from the state auditor&#x27;s tables: source, method and limits.">
+<meta property="og:url" content="https://pon00050.github.io/va-by-the-books/data/README.html">
 <link rel="stylesheet" href="../static/style.css">
 </head>
 <body>
+<a class="skip" href="#main">Skip to content</a>
 <header class="site-header">
   <a class="site-name" href="../index.html">Virginia By the Books</a>
   <p class="site-tagline">Independent research on Virginia local-government finances</p>
   <nav aria-label="Site"><a href="../index.html">Home</a> <a href="../late-audits.html">Late audits</a> <a href="../method.html">Method</a> <a href="../disclosure.html">Disclosure</a> <a href="../corrections.html">Corrections</a></nav>
 </header>
-<main>
+<main id="main">
 <article>
 <h1>How the late-audits file was made</h1>
 <h2>File</h2>
 <p><a href="late_audits_by_year.csv">late_audits_by_year.csv</a>: one row per fiscal year (2023, 2024, 2025).</p>
 <div class="table-wrap"><table><thead><tr><th>Column</th><th>Meaning</th></tr></thead><tbody><tr><td>fiscal_year</td><td>The fiscal year as the APA reports it; FY2025 means the fiscal year that ended in 2025</td></tr><tr><td>late_total</td><td>Localities the APA listed as late sending their audited annual financial report</td></tr><tr><td>counties, cities, towns</td><td>The same total, split by type of locality</td></tr><tr><td>late_1_30_days, late_31_60_days, late_over_60_days</td><td>The same total, split by the APA's lateness groups</td></tr><tr><td>not_submitted_by_report_date</td><td>Of the late total, those that had not sent the report when the APA published (included in the over-60-days group)</td></tr><tr><td>source_title, source_url</td><td>The APA report and web page each number was counted from</td></tr><tr><td>source_document_url</td><td>The APA's downloadable copy of the same report notes</td></tr></tbody></table></div>
 <h2>Source</h2>
-<p>The Auditor of Public Accounts (APA) publishes a Comparative Report of local government revenues and expenditures each year. Its Note 3, "Analysis of Locality Delayed Transmittal Data and Audited Financial Reports", contains Table 2, the list of localities that were late sending their audited financial report by the 15 December deadline in Code of Virginia § 15.2-2510. The three reports used are linked above; they were downloaded in November 2026.</p>
+<p>The Auditor of Public Accounts (APA) publishes a Comparative Report of local government revenues and expenditures each year. Its Note 3, "Analysis of Locality Delayed Transmittal Data and Audited Financial Reports", contains Table 2, the list of localities that were late sending their audited financial report by the December 15 deadline in Code of Virginia § 15.2-2510. The three reports used are linked above; they were downloaded in November 2026.</p>
 <h2>Method</h2>
 <ol><li>The Table 2 rows of each report were copied into a spreadsheet by a script, one row per locality and year (248 rows in all). The script stops if a year's row count differs from the count the APA states.</li><li>Rows were counted by fiscal year, type of locality and lateness group.</li><li>Check: each year's total equals the APA's stated total (75, 81, 92), the sum of the three types, and the sum of the three lateness groups.</li><li>"Not submitted by the report date": for fiscal years 2024 and 2025, the localities the APA marks with an asterisk; for fiscal year 2023, whose table has no asterisks, the localities the APA names in its text as not yet having sent their report (18). This was checked against the APA's text for each year.</li></ol>
 <h2>Limits</h2>
 <ul><li>Counts only. This file names no locality; the APA's tables do.</li><li>Lateness is in the APA's three groups; there is no arrival date.</li><li>A late audit is a delay in a required check. It is not a finding of loss or wrongdoing.</li></ul>
 <p>If you find an error, see the <a href="../corrections.html">corrections page</a>.</p>
 <section class="sources"><h2>Sources</h2><ul><li><a href="https://www.apa.virginia.gov/local-government/reports/comparative-reports/23739">APA Comparative Report, fiscal year 2025</a></li><li><a href="https://www.apa.virginia.gov/local-government/reports/comparative-reports/21977">APA Comparative Report, fiscal year 2024</a></li><li><a href="https://www.apa.virginia.gov/local-government/reports/comparative-reports/20725">APA Comparative Report, fiscal year 2023</a></li></ul></section>
-<p class="last-checked">Last checked November 2026.</p>
+<p class="last-checked">Published December 7, 2026 · Sources last checked November 21, 2026.</p>
 </article>
 </main>
 <footer class="site-footer">
   <p>Run by Jisoo Yi, an independent researcher, with help from AI agents. Not legal advice, and not an audit.
   <a href="../method.html">Method</a> · <a href="../disclosure.html">Disclosure</a> · <a href="../corrections.html">Corrections</a></p>
+  <p>Text and data: <a href="https://github.com/pon00050/va-by-the-books/blob/main/LICENSE">CC BY 4.0</a> · <a href="https://github.com/pon00050/va-by-the-books">Source and history on GitHub</a></p>
 </footer>
 </body>
 </html>

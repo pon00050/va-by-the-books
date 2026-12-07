@@ -21,6 +21,6 @@ release.
 
 Email pon00050@gmail.com, or open an issue in this repository. Corrections are listed on the site's Corrections page.
 
-## Licence
+## License
 
 Text and data: [Creative Commons Attribution 4.0 International](LICENSE) (CC BY 4.0).
